@@ -1,0 +1,53 @@
+{
+  "manifest": {
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": ""
+        },
+        "interfaces": []
+      }
+    },
+    "manifestVersion": "1.0",
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "name": "Health Micro-Habits Coach",
+          "summary": "Build healthy micro-habits with daily reminders and streak tracking",
+          "description": "Health Micro-Habits Coach helps you build simple daily health habits like stretching, drinking water, and taking eye breaks. Set custom reminder times, track your streaks, and get motivational feedback. Perfect for busy professionals who want hands-free habit building.",
+          "smallIconUri": "https://small-icon-uri",
+          "largeIconUri": "https://large-icon-uri",
+          "examplePhrases": [
+            "Alexa, open Health Micro-Habits Coach",
+            "Alexa, start setup",
+            "Alexa, check my streaks"
+          ],
+          "keywords": [
+            "health",
+            "habits",
+            "wellness",
+            "reminders",
+            "streaks"
+          ]
+        }
+      },
+      "isAvailableWorldwide": true,
+      "distributionMode": "PUBLIC",
+      "distributionCountries": []
+    },
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": true,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false,
+      "locales": {
+        "en-US": {
+          "privacyPolicyUrl": "",
+          "termsOfUseUrl": ""
+        }
+      }
+    }
+  }
+}
+

@@ -1,0 +1,14 @@
+[MASTER]
+ignore=boto3,ask_sdk_core
+extension-pkg-whitelist=boto3,ask_sdk_core
+
+[MESSAGES CONTROL]
+disable=
+    import-error,
+    no-member,
+    broad-exception-caught,
+    unused-argument
+
+[TYPECHECK]
+ignored-modules=boto3,ask_sdk_core
+

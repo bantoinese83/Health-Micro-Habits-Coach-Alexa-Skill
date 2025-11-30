@@ -1,0 +1,153 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "health micro habits coach",
+      "intents": [
+        {
+          "name": "OnboardingStartIntent",
+          "samples": [
+            "start setup",
+            "begin setup",
+            "set up habits",
+            "configure habits",
+            "start configuration",
+            "begin configuration"
+          ]
+        },
+        {
+          "name": "HabitSelectIntent",
+          "slots": [
+            {
+              "name": "habit",
+              "type": "HABIT_TYPE"
+            }
+          ],
+          "samples": [
+            "I want {habit}",
+            "let's do {habit}",
+            "I choose {habit}",
+            "set up {habit}",
+            "{habit}",
+            "I want to track {habit}"
+          ]
+        },
+        {
+          "name": "SetHabitTimeIntent",
+          "slots": [
+            {
+              "name": "time",
+              "type": "AMAZON.TIME"
+            }
+          ],
+          "samples": [
+            "at {time}",
+            "{time}",
+            "remind me at {time}",
+            "set it for {time}",
+            "I want it at {time}",
+            "schedule for {time}",
+            "in the {time}",
+            "every {time}",
+            "around {time}",
+            "about {time}",
+            "morning",
+            "afternoon",
+            "evening",
+            "night"
+          ]
+        },
+        {
+          "name": "CompleteHabitIntent",
+          "slots": [
+            {
+              "name": "habit",
+              "type": "HABIT_TYPE"
+            }
+          ],
+          "samples": [
+            "I did my {habit}",
+            "I completed {habit}",
+            "done with {habit}",
+            "finished {habit}",
+            "{habit} done",
+            "I finished my {habit}"
+          ]
+        },
+        {
+          "name": "CheckStreaksIntent",
+          "samples": [
+            "check my streaks",
+            "how am I doing",
+            "what are my streaks",
+            "show my progress",
+            "check progress",
+            "my streaks",
+            "how's my progress",
+            "what's my progress",
+            "tell me my stats",
+            "how are my habits",
+            "show me my stats",
+            "progress report"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "HABIT_TYPE",
+          "values": [
+            {
+              "id": "stretch",
+              "name": {
+                "value": "stretch",
+                "synonyms": [
+                  "stretching",
+                  "stretch break"
+                ]
+              }
+            },
+            {
+              "id": "water",
+              "name": {
+                "value": "water",
+                "synonyms": [
+                  "drink water",
+                  "hydration",
+                  "drinking water"
+                ]
+              }
+            },
+            {
+              "id": "eyes",
+              "name": {
+                "value": "eyes",
+                "synonyms": [
+                  "eye breaks",
+                  "eye break",
+                  "eye rest",
+                  "rest my eyes"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
+

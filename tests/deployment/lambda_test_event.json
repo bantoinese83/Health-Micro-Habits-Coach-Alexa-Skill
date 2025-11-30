@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "session": {
+    "sessionId": "test-session-simple",
+    "application": {
+      "applicationId": "amzn1.ask.skill.26472976-a90d-4670-9454-1041907540fc"
+    },
+    "user": {
+      "userId": "test-user-simple-123"
+    },
+    "new": true,
+    "attributes": {}
+  },
+  "context": {
+    "System": {
+      "application": {
+        "applicationId": "amzn1.ask.skill.26472976-a90d-4670-9454-1041907540fc"
+      },
+      "user": {
+        "userId": "test-user-simple-123"
+      },
+      "device": {
+        "deviceId": "test-device"
+      }
+    }
+  },
+  "request": {
+    "type": "LaunchRequest",
+    "requestId": "test-request-simple",
+    "timestamp": "2025-01-01T12:00:00Z",
+    "locale": "en-US"
+  }
+}
+

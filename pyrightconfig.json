@@ -1,0 +1,26 @@
+{
+  "include": [
+    "lambda_function.py",
+    "lambda"
+  ],
+  "exclude": [
+    "**/__pycache__",
+    "**/venv",
+    "**/.venv",
+    "**/node_modules"
+  ],
+  "venvPath": ".",
+  "venv": "venv",
+  "reportMissingImports": "none",
+  "reportMissingTypeStubs": false,
+  "reportPrivateImportUsage": "none",
+  "reportAttributeAccessIssue": "none",
+  "reportArgumentType": "none",
+  "reportUnusedVariable": "warning",
+  "reportUnusedFunction": "none",
+  "reportUnusedClass": "none",
+  "reportUnusedImport": "none",
+  "pythonVersion": "3.13",
+  "typeCheckingMode": "off"
+}
+
